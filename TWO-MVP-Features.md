@@ -1,4 +1,4 @@
-1. Spots
+# 1. Spots
 * CREATE
 * Method: POST
 * URL: /api/spots
@@ -16,7 +16,7 @@
 * URL: /api/spots/:spotId
 
 
-2. Reviews
+# 2. Reviews
 
 * CREATE
 * Method: PUT
