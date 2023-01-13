@@ -39,7 +39,8 @@ API routes documentation.
 Database schema image.
 Redux state pseudocode.
 
-
+# Database Schema
+![schema](https://ibb.co/1LHjGkB)
 
 # Store Shape:
 ```js
