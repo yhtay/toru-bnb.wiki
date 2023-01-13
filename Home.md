@@ -40,7 +40,7 @@ Database schema image.
 Redux state pseudocode.
 
 # Database Schema
-![Database schema](https://ibb.co/1LHjGkB)
+![Database Schema](https://i.ibb.co/Bt8F29v/airbnb-dbdiagram.png)
 
 # Store Shape:
 ```js
