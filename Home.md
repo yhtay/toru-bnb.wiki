@@ -5,36 +5,36 @@ API routes documentation.
 
 ## 1. Spots:
 ## 1.1 - Create
-Method: POST
-URL: /api/spots
+* Method: POST
+* URL: /api/spots
 
 ### 1.2 - Read
-Method: GET
-URL: /api/spots
+* Method: GET
+* URL: /api/spots
 
 ### 1.3 - Update
-Method: PUT
-URL: /api/spots/:spotId
+* Method: PUT
+* URL: /api/spots/:spotId
 
 
 ### 1.4 - Delete
-Method: DELETE
-URL: /api/spots/:spotId
+* Method: DELETE
+* URL: /api/spots/:spotId
 
 
 ## 2. Reviews:
 
 ###2.1 - READ
-Method: GET
-URL:/api/reviews/current
+* Method: GET
+* URL:/api/reviews/current
 
 ###2.2 - Create
-Method: POST
-URL: /api/spots/:spotId/reviews
+* Method: POST
+* URL: /api/spots/:spotId/reviews
 
 ###2.3 - DELETE
-Method: DELETE
-URL: /api/spots/:spotId/reviews
+* Method: DELETE
+* URL: /api/spots/:spotId/reviews
 
 
 Database schema image.
