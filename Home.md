@@ -24,15 +24,15 @@ API routes documentation.
 
 ## 2. Reviews:
 
-###2.1 - READ
+### 2.1 - READ
 * Method: GET
 * URL:/api/reviews/current
 
-###2.2 - Create
+### 2.2 - Create
 * Method: POST
 * URL: /api/spots/:spotId/reviews
 
-###2.3 - DELETE
+### 2.3 - DELETE
 * Method: DELETE
 * URL: /api/spots/:spotId/reviews
 
