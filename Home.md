@@ -3,7 +3,7 @@ Welcome to toru-bnb!!!
 Feature document outlining 2 MVP features as well as any additional features.
 API routes documentation.
 
-1. --- Spots:
+#1. Spots:
 1.1 - Create
 Method: POST
 URL: /api/spots
@@ -22,7 +22,7 @@ Method: DELETE
 URL: /api/spots/:spotId
 
 
-2. --- Reviews:
+#2. Reviews:
 2.1 - Create
 Method: POST
 URL: /api/spots/:spotId/reviews
