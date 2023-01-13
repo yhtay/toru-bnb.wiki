@@ -1,5 +1,42 @@
 Welcome to toru-bnb!!!
 
+Feature document outlining 2 MVP features as well as any additional features.
+API routes documentation.
+
+1. --- Spots:
+1.1 - Create
+Method: POST
+URL: /api/spots
+
+1.2 - Read
+Method: GET
+URL: /api/spots
+
+1.3 - Update
+Method: PUT
+URL: /api/spots/:spotId
+
+
+1.4 - Delete
+Method: DELETE
+URL: /api/spots/:spotId
+
+
+2. --- Reviews:
+2.1 - Create
+Method: POST
+URL: /api/spots/:spotId/reviews
+
+2.2 - DELETE
+Method: DELETE
+URL: /api/spots/:spotId/reviews
+
+
+Database schema image.
+Redux state pseudocode.
+
+
+
 Store Shape:
 
 ```js
