@@ -1,31 +1,31 @@
 # 1. Spots
-* CREATE
+##  CREATE
 * Method: POST
 * URL: /api/spots
 
-* READ
+## READ
 * Method: GET
 * URL: /api/spots
 
-* UPDATE
+## UPDATE
 * Method: PUT
 * URL: /api/spots/:spotId
 
-* DELETE
+## DELETE
 * Method: DELETE
 * URL: /api/spots/:spotId
 
 
 # 2. Reviews
 
-* CREATE
+## CREATE
 * Method: PUT
 * URL: /api/reviews
 
-* READ
+## READ
 * Method: GET
 * URL: /api/reviews
 
-* DELETE
+## DELETE
 * Method: DELETE
 * URL: /api/reviews/reviewsId
