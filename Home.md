@@ -40,7 +40,7 @@ Database schema image.
 Redux state pseudocode.
 
 # Database Schema
-![schema](https://ibb.co/1LHjGkB)
+![Database schema](https://ibb.co/1LHjGkB)
 
 # Store Shape:
 ```js
